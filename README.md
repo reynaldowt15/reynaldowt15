@@ -23,12 +23,8 @@ I enjoy turning real-world problems into practical software solutions, from desi
 ### Frontend & Mobile
 [![Frontend](https://skillicons.dev/icons?i=html,css,react,nextjs,flutter,tailwind,bootstrap)](https://skillicons.dev)
 
-React Native · Expo · DaisyUI
-
 ### Backend
 [![Backend](https://skillicons.dev/icons?i=nodejs,express,graphql)](https://skillicons.dev)
-
-REST API · Apollo Server · Apollo Client · JWT
 
 ### Database
 [![Database](https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase)](https://skillicons.dev)
